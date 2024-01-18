@@ -4,4 +4,4 @@
 
 As for now, there isn't much here. 
 
-¯\_(ツ)_/¯
+¯\\_(ツ)_/¯
