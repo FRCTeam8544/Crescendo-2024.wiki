@@ -17,5 +17,3 @@ REV online install link https://software-metadata.revrobotics.com/REVLib-2024.js
 [Swerve Drive Template](https://github.com/REVrobotics/MAXSwerve-Java-Template)
 
 [Link to original Chief Delphi post](https://www.chiefdelphi.com/t/2024-software-download-links/448077)
-
-[Swerve Drive Template](https://github.com/REVrobotics/MAXSwerve-Java-Template)
