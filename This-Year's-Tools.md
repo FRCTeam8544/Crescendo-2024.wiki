@@ -15,3 +15,5 @@ REV API Downloads (STILL 2023 DOCS) [REVLib Information - SPARK MAX](https://doc
 REV online install link https://software-metadata.revrobotics.com/REVLib-2024.json
 
 [Link to original Chief Delphi post](https://www.chiefdelphi.com/t/2024-software-download-links/448077)
+
+[Swerve Drive Template](https://github.com/REVrobotics/MAXSwerve-Java-Template)
